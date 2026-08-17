@@ -1,0 +1,29 @@
+.button1 {
+  width: 100px;
+  height: 50px;
+  border: 5px solid red;
+  margin: 50px;
+}
+.button2 {
+  width: 100px;
+  height: 50px;
+  border: 5px solid green;
+  margin: 50px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.caret {
+  cursor: pointer;
+  user-select: none;
+}
+
+.nested {
+  display: none;
+}
+
+.active {
+  display: block;
+}
